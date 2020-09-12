@@ -1,0 +1,1 @@
+[Microsoft identity platform videos](https://docs.microsoft.com/en-us/azure/active-directory/develop/identity-videos)
