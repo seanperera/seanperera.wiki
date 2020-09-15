@@ -1,0 +1,1 @@
+[Best practices for using content delivery networks (CDNs)](https://docs.microsoft.com/en-us/azure/architecture/best-practices/cdn?WT.mc_id=thomasmaurer-blog-thmaure)
