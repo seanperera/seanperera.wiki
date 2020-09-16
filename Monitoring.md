@@ -1,0 +1,1 @@
+[Application Insights for ASP.NET Core applications](https://docs.microsoft.com/en-us/azure/azure-monitor/app/asp-net-core?WT.mc_id=thomasmaurer-blog-thmaure)
